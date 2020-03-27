@@ -15,3 +15,5 @@ General Notes (by zzVertigo):
 * principal name is confirmed to be a multistring.. however its unclear if its actually checked to be a specific value
 
 * the nonce of the TGT context is checked with the nonce in AS-REP
+
+* ACCOUNT_CREATION struct is to be encrypted with the nonceHmac key and it's key usage should be set to the salt (1203)!!
